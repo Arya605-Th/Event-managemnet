@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EventEase - Events</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Page written by: Rajshree -->
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="logo" href="index.html">Event<span>Ease</span></a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="events.html" class="active">Events</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="about.html">About &amp; Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h2>All Events</h2>
+    <p class="subtitle">Pick a category, then click "View Details" on any event.</p>
+
+    <!-- Filled by events.js when you click View Details -->
+    <div id="detailBox" class="detail-box hidden"></div>
+
+    <div class="filters" id="filters"></div>
+    <div class="cards" id="eventList"></div>
+  </div>
+
+  <footer>EventEase - MIT-ADT University BCA Group Project (HTML, CSS and JavaScript)</footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/events.js"></script>
+</body>
+</html>

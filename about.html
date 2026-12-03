@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EventEase - About &amp; Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Page written by: Saniya -->
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="logo" href="index.html">Event<span>Ease</span></a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="about.html" class="active">About &amp; Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h2>About EventEase</h2>
+    <p class="subtitle">EventEase is our BCA group project at MIT-ADT University. It is a simple website where students can browse college events and register for them using only HTML, CSS and JavaScript.</p>
+
+    <h2>Our Team</h2>
+    <div class="team">
+      <div class="member">
+        <h3>Arya</h3>
+        <div class="role">Team Leader / Home &amp; CSS</div>
+        <p>Shared stylesheet (css/style.css), navigation bar, and the Home page (index.html, js/home.js).</p>
+      </div>
+      <div class="member">
+        <h3>Rajshree</h3>
+        <div class="role">Events Page &amp; Data</div>
+        <p>Event array (js/data.js), category filter buttons, and event details view (events.html, js/events.js).</p>
+      </div>
+      <div class="member">
+        <h3>Nikhil</h3>
+        <div class="role">Registration Page</div>
+        <p>Registration form, input validation, fee calculation, and localStorage table (register.html, js/register.js).</p>
+      </div>
+      <div class="member">
+        <h3>Saniya</h3>
+        <div class="role">About, Contact &amp; Report</div>
+        <p>About &amp; Contact page (about.html, js/contact.js), project documentation, ER diagram, and testing.</p>
+      </div>
+    </div>
+
+    <h2>Contact Us</h2>
+    <form id="contactForm" class="form-box" novalidate>
+      <label for="cname">Your name</label>
+      <input type="text" id="cname" placeholder="Enter your name">
+      <div class="error" id="cnameError"></div>
+
+      <label for="cemail">Your email</label>
+      <input type="email" id="cemail" placeholder="you@example.com">
+      <div class="error" id="cemailError"></div>
+
+      <label for="cmessage">Message</label>
+      <textarea id="cmessage" rows="4" placeholder="Write your message here..."></textarea>
+      <div class="error" id="cmessageError"></div>
+
+      <button type="submit" class="btn">Send</button>
+      <div id="contactMsg" class="message hidden"></div>
+    </form>
+  </div>
+
+  <footer>EventEase - MIT-ADT University BCA Group Project (HTML, CSS and JavaScript)</footer>
+
+  <script src="js/contact.js"></script>
+</body>
+</html>
