@@ -1,4 +1,4 @@
-// Written by: Nikhil
+
 
 var form = document.getElementById("regForm");
 var eventSelect = document.getElementById("eventSelect");
@@ -61,10 +61,9 @@ function validateForm() {
   if (name === "") {
     setError("nameError", "Please enter your name.");
     ok = false;
-  } else {
+  } else   {
     setError("nameError", "");
   }
-
   var emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
   if (!emailPattern.test(email)) {
     setError("emailError", "Please enter a valid email.");
