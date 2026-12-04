@@ -1,5 +1,12 @@
-// events.js - event list, category filter and details box
-// Written by: Rajshree
+
+
+
+
+
+
+
+
+
 
 var listBox = document.getElementById("eventList");
 var filterBox = document.getElementById("filters");
