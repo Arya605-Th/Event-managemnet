@@ -21,10 +21,10 @@ A responsive, frontend-only college event discovery and registration web prototy
 | **Saniya** | About, Contact & Documentation Lead | `about.html`, `js/contact.js`, Project Report | About & Team page, validated contact enquiry form, system diagrams, SRS documentation, and testing |
 
 ### Detailed Role Breakdown
-- **Member 1 — Arya (Team Leader | Home & CSS):** Led overall project structure and UI consistency; built the shared stylesheet (`css/style.css`), responsive navigation header, homepage layout (`index.html`), and featured events script (`js/home.js`).
+- **Member 1 — Arya (Home & CSS):** Led overall project structure and UI consistency; built the shared stylesheet (`css/style.css`), responsive navigation header, homepage layout (`index.html`), and featured events script (`js/home.js`).
 - **Member 2 — Rajshree (Frontend Developer | Events Page & Data):** Designed the 8-event JavaScript dataset and formatting helpers (`js/data.js`), and built the category filter system and expandable event details view (`events.html`, `js/events.js`).
-- **Member 3 — Nikhil (Frontend Developer | Registration Page):** Built the interactive registration workflow (`register.html`, `js/register.js`), including `?event=id` query pre-selection, automatic ticket fee calculation, form validation, and `localStorage` record persistence.
-- **Member 4 — Saniya (Frontend Developer & Documentation Lead | About, Contact & Report):** Built the About & Team overview page (`about.html`), implemented contact form validation (`js/contact.js`), and prepared the SRS, system diagrams, test cases, and project report.
+- **Member 3 — Nikhil (Registration Page):** Built the interactive registration workflow (`register.html`, `js/register.js`), including `?event=id` query pre-selection, automatic ticket fee calculation, form validation, and `localStorage` record persistence.
+- **Member 4 — Saniya (Documentation Lead | About, Contact & Report):** Built the About & Team overview page (`about.html`), implemented contact form validation (`js/contact.js`), and prepared the SRS, system diagrams, test cases, and project report.
   
 ---
 
