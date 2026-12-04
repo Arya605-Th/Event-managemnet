@@ -8,7 +8,7 @@ A responsive, frontend-only college event discovery and registration web prototy
 
 # EventEase — Event Management System
 
-**Live Website:** [Open EventEase Demo](https://your-username.github.io/your-repo-name/)
+**Live Website:** [Open EventEase Demo](https://splendorous-lebkuchen-14fbe7.netlify.app)
 
 ---
 ## Team Members & Roles
