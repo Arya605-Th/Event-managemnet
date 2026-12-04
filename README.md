@@ -6,7 +6,9 @@
 
 A responsive, frontend-only college event discovery and registration web prototype built with **HTML5**, **CSS3**, and **Vanilla JavaScript** for **BCA – Applied Data Science & Analytics** at **MIT-ADT University, Pune**.
 
-Live website Link - file:///C:/EventEase_Website_4_Members/EventEase/index.html
+# EventEase — Event Management System
+
+**Live Website:** [Open EventEase Demo](https://your-username.github.io/your-repo-name/)
 
 ---
 ## Team Members & Roles
