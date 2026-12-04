@@ -32,3 +32,20 @@ EventEase/
     ├── events.js       # Handles category filtering and expandable details
     ├── register.js     # Handles validation, fee calculation & localStorage
     └── contact.js      # Handles contact form validation and confirmation
+
+---
+
+## Team Members & Roles
+
+| Member | Role | Assigned Files | Key Responsibilities |
+| :--- | :--- | :--- | :--- |
+| **Arya** | Team Leader & Home/CSS Lead | `index.html`, `css/style.css`, `js/home.js` | Project coordination, shared responsive stylesheet, navigation bar, hero banner, and featured events |
+| **Rajshree** | Events & Data Lead | `events.html`, `js/data.js`, `js/events.js` | Event dataset structure, date/price formatters, category filter buttons, and expandable details panel |
+| **Nikhil** | Registration & Logic Lead | `register.html`, `js/register.js` | Registration form, URL pre-selection, live fee calculator, input validation, and `localStorage` summary table |
+| **Saniya** | About, Contact & Documentation Lead | `about.html`, `js/contact.js`, Project Report | About & Team page, validated contact enquiry form, system diagrams, SRS documentation, and testing |
+
+### Detailed Role Breakdown
+- **Member 1 — Arya (Team Leader | Home & CSS):** Led overall project structure and UI consistency; built the shared stylesheet (`css/style.css`), responsive navigation header, homepage layout (`index.html`), and featured events script (`js/home.js`).
+- **Member 2 — Rajshree (Frontend Developer | Events Page & Data):** Designed the 8-event JavaScript dataset and formatting helpers (`js/data.js`), and built the category filter system and expandable event details view (`events.html`, `js/events.js`).
+- **Member 3 — Nikhil (Frontend Developer | Registration Page):** Built the interactive registration workflow (`register.html`, `js/register.js`), including `?event=id` query pre-selection, automatic ticket fee calculation, form validation, and `localStorage` record persistence.
+- **Member 4 — Saniya (Frontend Developer & Documentation Lead | About, Contact & Report):** Built the About & Team overview page (`about.html`), implemented contact form validation (`js/contact.js`), and prepared the SRS, system diagrams, test cases, and project report.
