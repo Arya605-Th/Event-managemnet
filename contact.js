@@ -1,7 +1,5 @@
 // contact.js - contact form validation
 // Written by: Saniya
-// This form checks the input and shows a confirmation message.
-// Sending a real email requires a backend server, which is outside our scope.
 
 var contactForm = document.getElementById("contactForm");
 var contactMsg = document.getElementById("contactMsg");
