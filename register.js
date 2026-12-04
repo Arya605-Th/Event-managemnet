@@ -7,7 +7,6 @@ var totalFeeText = document.getElementById("totalFee");
 var successBox = document.getElementById("successBox");
 var tableBody = document.getElementById("regTableBody");
 
-// 1. Fill the dropdown with all events
 for (var i = 0; i < events.length; i++) {
   var option = document.createElement("option");
   option.value = events[i].id;
@@ -15,7 +14,6 @@ for (var i = 0; i < events.length; i++) {
   eventSelect.appendChild(option);
 }
 
-// 2. Helper to find an event object by its ID
 function findEventById(id) {
   for (var i = 0; i < events.length; i++) {
     if (events[i].id === id) {
@@ -25,7 +23,6 @@ function findEventById(id) {
   return null;
 }
 
-// 3. Calculate and display total fee whenever event or ticket count changes
 function updateTotal() {
   var chosenId = Number(eventSelect.value);
   var qty = Number(ticketsInput.value);
@@ -43,19 +40,16 @@ function updateTotal() {
 eventSelect.onchange = updateTotal;
 ticketsInput.oninput = updateTotal;
 
-// 4. If we came from the Home or Events page, pre-select the event (register.html?event=3)
 var params = new URLSearchParams(window.location.search);
 if (params.get("event")) {
   eventSelect.value = params.get("event");
 }
 updateTotal();
 
-// 5. Small helper to show or clear an error message under a field
-function setError(id, text) {
   document.getElementById(id).textContent = text;
 }
 
-// 6. Check every field. Returns true only if everything is valid.
+
 function validateForm() {
   var ok = true;
 
@@ -103,7 +97,6 @@ function validateForm() {
   return ok;
 }
 
-// 7. Read saved registrations from localStorage
 function getRegistrations() {
   var saved = localStorage.getItem("registrations");
   if (saved === null) {
@@ -112,7 +105,6 @@ function getRegistrations() {
   return JSON.parse(saved);
 }
 
-// 8. Show saved registrations in the table
 function showTable() {
   var list = getRegistrations();
   var html = "";
@@ -132,14 +124,12 @@ function showTable() {
   tableBody.innerHTML = html;
 }
 
-// 9. Clear saved registrations (helpful during project demo)
 function clearRegistrations() {
   localStorage.removeItem("registrations");
   successBox.className = "message hidden";
   showTable();
 }
 
-// 10. When the form is submitted
 form.onsubmit = function (e) {
   e.preventDefault();
 
