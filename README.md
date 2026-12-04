@@ -5,6 +5,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
 A responsive, frontend-only college event discovery and registration web prototype built with **HTML5**, **CSS3**, and **Vanilla JavaScript** for **BCA – Applied Data Science & Analytics** at **MIT-ADT University, Pune**.
+Live website Link - file:///C:/EventEase_Website_4_Members/EventEase/index.html
 
 ---
 ## Team Members & Roles
