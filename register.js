@@ -1,6 +1,4 @@
-// register.js - registration form, validation, fee calculation and saving
 // Written by: Nikhil
-// There is no server, so registrations are saved in the browser using localStorage.
 
 var form = document.getElementById("regForm");
 var eventSelect = document.getElementById("eventSelect");
