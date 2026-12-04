@@ -1,13 +1,3 @@
-
-
-
-
-
-
-
-
-
-
 var listBox = document.getElementById("eventList");
 var filterBox = document.getElementById("filters");
 var detailBox = document.getElementById("detailBox");
